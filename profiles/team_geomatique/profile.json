@@ -4,9 +4,9 @@
   "description": "Service Géomatique",
   "author": "Emilie BIGORNE",
   "email": "emilie.bigorne@eptb-loire.fr",
-  "icon": "images/autumn.ico",
-  "splash": "images/splash_teamSIG.png",
-  "version": "1.4.1",
+  "icon": "images/noel.ico",
+  "splash": "images/splash_equipegeom_noel.png",
+  "version": "1.4.2",
  "plugins": [
     {
       "name": "Layers menu from project",

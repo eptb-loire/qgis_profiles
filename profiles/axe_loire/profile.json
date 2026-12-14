@@ -5,11 +5,11 @@
   "description": "Profil pour les utilisateurs situés sur l'axe Loire, de la confluence avec l'Allier jusqu'à la confluence avec l'Indre",
   "author": "Emilie BIGORNE",
   "email": "emilie.bigorne@eptb-loire.fr",
-  "icon": "images/autumn.ico",
-  "splash": "images/splash_AxeLoire.png",
+  "icon": "images/noel.ico",
+  "splash": "images/splash_axeloire_noel.png",
   "qgisMinimumVersion": "3.28.4",
   "qgisMaximumVersion": "3.99.10",
-  "version": "4.3.1",
+  "version": "4.3.2",
   "plugins": [
     {
       "name": "Layers menu from project",
